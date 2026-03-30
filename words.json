@@ -1,0 +1,718 @@
+[
+  {
+    "word": "nonchalant",
+    "type": "adjective",
+    "meaning": "calm and not showing much emotion, even in a situation where most people would react",
+    "meaning_slang": "acting like you don’t care (on purpose to seem cool)",
+    "meaning_zh": "淡定的／表現得不在意的",
+    "example": "He stayed nonchalant even after hearing the bad news.",
+    "example_zh": "就算聽到壞消息，他還是表現得很淡定。"
+  },
+  {
+    "word": "I'm down",
+    "type": "phrase",
+    "meaning": "I want to do it / I agree to the plan",
+    "meaning_zh": "我可以／我想去／我願意",
+    "example": "Do you want to get food later? I'm down.",
+    "example_zh": "等一下要不要去吃東西？我可以。"
+  },
+  {
+    "word": "bet",
+    "type": "slang",
+    "meaning": "okay / sounds good / agreed",
+    "meaning_zh": "好啊／沒問題",
+    "example": "We’re meeting at 7. Bet.",
+    "example_zh": "我們七點見。好啊。"
+  },
+  {
+    "word": "bffr",
+    "type": "slang",
+    "meaning": "be for real; used when someone is being unrealistic or ridiculous",
+    "meaning_zh": "拜託現實一點／認真點好嗎",
+    "example": "You think that’s a good idea? Bffr.",
+    "example_zh": "你覺得那是個好主意？認真點好嗎。"
+  },
+  {
+    "word": "figure out",
+    "type": "phrasal verb",
+    "meaning": "to understand something or find a solution",
+    "meaning_zh": "弄懂／想出來／解決",
+    "example": "I need to figure out how to fix this.",
+    "example_zh": "我需要想辦法解決這個問題。"
+  },
+  {
+    "word": "hang out",
+    "type": "phrasal verb",
+    "meaning": "to spend time together casually",
+    "meaning_zh": "一起待著／一起玩（不一定是出去玩）",
+    "example": "We just stayed home and hung out.",
+    "example_zh": "我們只是待在家裡一起聊天。"
+  },
+  {
+    "word": "rip off",
+    "type": "phrasal verb",
+    "meaning": "to charge too much money or cheat someone",
+    "meaning_zh": "坑錢／被當盤子",
+    "example": "That place totally ripped me off.",
+    "example_zh": "那家店真的在坑我錢。"
+  },
+  {
+    "word": "run into",
+    "type": "phrasal verb",
+    "meaning": "to meet someone unexpectedly",
+    "meaning_zh": "偶遇",
+    "example": "I ran into him at the store.",
+    "example_zh": "我在店裡偶遇他。"
+  },
+  {
+    "word": "solid",
+    "type": "adjective",
+    "meaning": "good and reliable; better than average",
+    "meaning_zh": "不錯的／很穩的",
+    "example": "That was a solid performance.",
+    "example_zh": "那表現很不錯。"
+  },
+  {
+    "word": "clutch",
+    "type": "slang",
+    "meaning": "very useful at the perfect moment",
+    "meaning_zh": "關鍵時刻超有用／神救援",
+    "example": "That answer was clutch.",
+    "example_zh": "那個回答真的救場。"
+  },
+  {
+    "word": "issue",
+    "type": "noun",
+    "meaning": "a problem or concern",
+    "meaning_extended": "can be used formally (serious problem) or casually (small inconvenience or annoyance)",
+    "meaning_zh": "問題／狀況（可大可小）",
+    "example": "He likes you. Whats the issue?",
+    "example_zh": "他喜歡你啊，有什麼問題嗎？"
+  },
+  {
+    "word": "random",
+    "type": "adjective",
+    "meaning": "unexpected, slightly strange, or not connected",
+    "meaning_slang": "something that feels out of place or comes out of nowhere",
+    "meaning_zh": "很突然的／莫名其妙的",
+    "example": "That was such a random question.",
+    "example_zh": "那問題真的很突然。"
+  },
+  {
+    "word": "catch up",
+    "type": "phrasal verb",
+    "meaning": "to talk with someone after not seeing them for a while",
+    "meaning_zh": "敘舊／聊近況",
+    "example": "We should catch up sometime.",
+    "example_zh": "我們應該找時間聊一下近況。"
+  },
+  {
+    "word": "valid",
+    "type": "slang",
+    "meaning": "reasonable or understandable",
+    "meaning_slang": "used to agree with someone’s feelings or opinion",
+    "meaning_zh": "有道理／可以理解",
+    "example": "Yeah, that’s valid.",
+    "example_zh": "嗯，那很合理。"
+  },
+  {
+    "word": "pull off",
+    "type": "phrasal verb",
+    "meaning": "to succeed in doing something difficult",
+    "meaning_zh": "成功做到（困難的事）",
+    "example": "I can’t believe you pulled that off.",
+    "example_zh": "我不敢相信你真的做到了。"
+  },
+  {
+    "word": "call out",
+    "type": "phrasal verb",
+    "meaning": "to confront someone about their behavior, especially when they are wrong",
+    "meaning_zh": "當面指出問題／抓包",
+    "example": "She called him out for lying.",
+    "example_zh": "她當面指出他在說謊。"
+  },
+  {
+    "word": "mid",
+    "type": "slang",
+    "meaning": "average or not very good",
+    "meaning_zh": "普通／還好而已",
+    "example": "That movie was kinda mid.",
+    "example_zh": "那部電影有點普通。"
+  },
+  {
+    "word": "carry",
+    "type": "slang",
+    "meaning": "to do most of the work or perform much better than others in a group",
+    "meaning_zh": "扛全場／帶飛",
+    "example": "He carried the whole team.",
+    "example_zh": "他一個人扛整個隊伍。"
+  },
+  {
+    "word": "backfire",
+    "type": "verb",
+    "meaning": "to have the opposite effect than intended",
+    "meaning_zh": "適得其反",
+    "example": "That plan completely backfired.",
+    "example_zh": "那個計畫完全適得其反。"
+  },
+  {
+    "word": "lag",
+    "type": "verb",
+    "meaning": "to be slow or delayed",
+    "meaning_extended": "can refer to internet delay or feeling mentally slow",
+    "meaning_zh": "延遲／卡住（網路或腦袋）",
+    "example": "Sorry, my brain is lagging today.",
+    "example_zh": "抱歉，我今天腦袋有點卡。"
+  },
+  {
+    "word": "vibe",
+    "type": "noun",
+    "meaning": "the feeling or atmosphere of a person, place, or situation",
+    "meaning_slang": "the overall mood someone gives off",
+    "meaning_zh": "氛圍／感覺",
+    "example": "I like the vibe here.",
+    "example_zh": "我很喜歡這裡的氛圍。"
+  },
+  {
+    "word": "subtle",
+    "type": "adjective",
+    "meaning": "not obvious; expressed in a quiet or indirect way",
+    "meaning_zh": "不明顯的／細微的",
+    "example": "It was a subtle change, but I noticed it.",
+    "example_zh": "那是個不太明顯的變化，但我有注意到。"
+  },
+  {
+    "word": "hinting",
+    "type": "verb",
+    "meaning": "suggesting something indirectly without saying it clearly",
+    "meaning_zh": "暗示",
+    "example": "She was hinting that she wanted to leave.",
+    "example_zh": "她在暗示她想離開。"
+  },
+  {
+    "word": "off",
+    "type": "adjective",
+    "meaning": "not quite right; slightly strange or different than usual",
+    "meaning_zh": "怪怪的／不太對勁",
+    "example": "He seemed kinda off today.",
+    "example_zh": "他今天感覺有點怪怪的。"
+  },
+  {
+    "word": "push through",
+    "type": "phrasal verb",
+    "meaning": "to continue doing something even when it is difficult or tiring",
+    "meaning_zh": "撐過去／硬撐完成",
+    "example": "I was exhausted, but I pushed through.",
+    "example_zh": "我很累，但還是撐過去了。"
+  },
+  {
+    "word": "hold up",
+    "type": "phrase",
+    "meaning": "wait a moment; pause",
+    "meaning_zh": "等一下／先等等",
+    "example": "Hold up, let me check something.",
+    "example_zh": "等一下，我先確認一下。"
+  },
+  {
+    "word": "read the room",
+    "type": "phrase",
+    "meaning": "to understand the mood or situation and act appropriately",
+    "meaning_zh": "看場合／看氣氛",
+    "example": "You need to read the room before making jokes.",
+    "example_zh": "你要先看氣氛再開玩笑。"
+  },
+  {
+    "word": "smooth",
+    "type": "adjective",
+    "meaning": "confident and natural in a way that is attractive or impressive",
+    "meaning_zh": "很會講話的／很自然不尷尬的",
+    "example": "That was a smooth move.",
+    "example_zh": "那真的很會。"
+  },
+  {
+    "word": "flaky",
+    "type": "adjective",
+    "meaning": "not reliable; often cancels plans or changes last minute",
+    "meaning_zh": "常放鳥的／不可靠的",
+    "example": "He’s kinda flaky with plans.",
+    "example_zh": "他約事情很常放鳥。"
+  },
+  {
+    "word": "last minute",
+    "type": "phrase",
+    "meaning": "done very late or right before something happens",
+    "meaning_zh": "臨時的／最後一刻",
+    "example": "He always makes plans last minute.",
+    "example_zh": "他都很臨時才安排事情。"
+  },
+  {
+    "word": "call it / called it",
+    "type": "phrase",
+    "meaning": "to decide something, predict something, or say you were right after predicting it",
+    "meaning_extended": "“call it” = to decide or predict something; “called it” = used after you correctly predicted something",
+    "meaning_zh": "判定／決定／我早就說了",
+    "example": "I’m calling it — they’re dating.",
+    "example_zh": "我先說，他們一定在交往。",
+    "example_2": "I knew it would happen. Called it.",
+    "example_zh_2": "我就知道會這樣，我早就說了。"
+  },
+  {
+    "word": "trade-off",
+    "type": "noun",
+    "meaning": "a situation where you give up one thing to gain another",
+    "meaning_zh": "取捨",
+    "example": "There’s always a trade-off between time and quality.",
+    "example_zh": "時間和品質之間總是要取捨。"
+  },
+  {
+    "word": "drip",
+    "type": "slang",
+    "meaning": "stylish clothing or a cool fashion sense",
+    "meaning_zh": "穿搭很有型／很會穿",
+    "example": "His outfit has serious drip.",
+    "example_zh": "他的穿搭真的很有型。"
+  },
+  {
+    "word": "pull through",
+    "type": "phrasal verb",
+    "meaning": "to succeed or survive a difficult situation",
+    "meaning_zh": "撐過來／挺過去",
+    "example": "I didn’t think I could do it, but I pulled through.",
+    "example_zh": "我本來覺得不行，但最後還是撐過來了。"
+  },
+  {
+    "word": "go-to",
+    "type": "adjective",
+    "meaning": "your usual or favorite choice",
+    "meaning_zh": "首選／常用的",
+    "example": "That’s my go-to order.",
+    "example_zh": "那是我平常都點的。"
+  },
+  {
+    "word": "pick up on",
+    "type": "phrasal verb",
+    "meaning": "to notice or understand something (often subtle)",
+    "meaning_zh": "察覺到／注意到",
+    "example": "She picked up on his mood right away.",
+    "example_zh": "她馬上察覺到他的情緒。"
+  },
+  {
+    "word": "ick",
+    "type": "slang",
+    "meaning": "a sudden feeling of dislike or discomfort toward someone",
+    "meaning_zh": "瞬間下頭／突然覺得很不行",
+    "example": "That gave me the ick.",
+    "example_zh": "那真的讓我瞬間下頭。"
+  },
+  {
+    "word": "blow up",
+    "type": "phrasal verb",
+    "meaning": "to suddenly become very popular or to receive a lot of attention",
+    "meaning_extended": "can also mean your phone gets a lot of messages quickly",
+    "meaning_zh": "爆紅／訊息爆掉",
+    "example": "Her post blew up overnight.",
+    "example_zh": "她的貼文一夜爆紅。"
+  },
+  {
+    "word": "follow up",
+    "type": "phrasal verb",
+    "meaning": "to check again or continue something after an earlier action",
+    "meaning_zh": "後續跟進／再確認",
+    "example": "I’ll follow up with them tomorrow.",
+    "example_zh": "我明天會再跟他們確認。"
+  },
+  {
+    "word": "savvy",
+    "type": "adjective",
+    "meaning": "having practical knowledge or good understanding",
+    "meaning_zh": "很懂的／很有經驗的",
+    "example": "She’s very tech-savvy.",
+    "example_zh": "她很懂科技。"
+  },
+  {
+    "word": "pet peeve",
+    "type": "noun",
+    "meaning": "something small that annoys you a lot",
+    "meaning_zh": "讓人很煩的小事／雷點",
+    "example": "People chewing loudly is my pet peeve.",
+    "example_zh": "別人吃東西很大聲是我的雷點。"
+  },
+  {
+    "word": "sketchy",
+    "type": "adjective",
+    "meaning": "suspicious or not trustworthy",
+    "meaning_zh": "可疑的／不太安全的",
+    "example": "That place looks kinda sketchy.",
+    "example_zh": "那地方看起來有點可疑。"
+  },
+  {
+    "word": "sneaky",
+    "type": "adjective",
+    "meaning": "doing things secretly in a tricky or slightly dishonest way",
+    "meaning_zh": "偷偷來的／有點狡猾的",
+    "example": "That was a sneaky move.",
+    "example_zh": "那招有點陰。"
+  },
+  {
+    "word": "hesitate",
+    "type": "verb",
+    "meaning": "to pause before doing or saying something",
+    "meaning_zh": "猶豫",
+    "example": "She hesitated before answering.",
+    "example_zh": "她回答前猶豫了一下。"
+  },
+  {
+    "word": "crash out",
+    "type": "slang",
+    "meaning": "to fall asleep very quickly because you are extremely tired",
+    "meaning_zh": "直接睡死／秒睡",
+    "example": "I was so tired I just crashed out.",
+    "example_zh": "我太累直接睡死。"
+  },
+  {
+    "word": "blunt",
+    "type": "adjective",
+    "meaning": "very direct and honest, sometimes in a way that can seem rude",
+    "meaning_zh": "很直接的／有點不客氣的",
+    "example": "He’s very blunt when he talks.",
+    "example_zh": "他講話很直接。"
+  },
+  {
+    "word": "hit",
+    "type": "slang",
+    "meaning": "to strongly affect someone emotionally or mentally",
+    "meaning_extended": "can be used for negative impact (reality hit) or positive impact (something feels really good or meaningful)",
+    "meaning_zh": "很有感／很打到（好或壞）",
+    "example": "That moment really hit me.",
+    "example_zh": "那一刻真的很打到我。",
+    "example_2": "This song hits so hard.",
+    "example_zh_2": "這首歌真的很有感。"
+  },
+  {
+  "word": "phase",
+  "type": "noun",
+  "meaning": "a temporary period where someone likes or does something a lot",
+  "meaning_zh": "一段特別喜歡或常做某事的時期",
+  "note": "Usually used for interests, habits, or styles (like fashion, music, hobbies)",
+  "example": "It's just a phase.",
+  "example_zh": "那只是個暫時喜歡那樣而已。",
+  "example2": "I went through a K-pop phase.",
+  "example2_zh": "我曾經有一段很迷 K-pop 的時期。"
+},
+  {
+    "word": "weirdly",
+    "type": "adverb",
+    "meaning": "in a strange or unexpected way",
+    "meaning_zh": "奇怪地／意外地",
+    "example": "It’s weirdly good.",
+    "example_zh": "意外地還不錯。"
+  },
+  {
+    "word": "stacked",
+    "type": "slang",
+    "meaning": "having a lot of advantages, skills, or strong qualities",
+    "meaning_zh": "很強的／很猛的（條件很好）",
+    "example": "Her resume is stacked.",
+    "example_zh": "她的履歷超強。"
+  },
+{
+    "word": "switch up",
+    "type": "phrasal verb",
+    "meaning": "to change something, often suddenly or in a noticeable way",
+    "meaning_zh": "改變／突然換風格",
+    "example": "He switched up his style recently.",
+    "example_zh": "他最近改變了風格。"
+  },
+  {
+    "word": "low effort",
+    "type": "phrase",
+    "meaning": "not putting much time or energy into something",
+    "meaning_zh": "很隨便的／沒用心的",
+    "example": "That was such a low effort response.",
+    "example_zh": "那回覆也太隨便了。"
+  },
+  {
+    "word": "pull up",
+    "type": "slang",
+    "meaning": "to arrive at a place",
+    "meaning_zh": "出現／到場",
+    "example": "I’ll pull up in 10 minutes.",
+    "example_zh": "我十分鐘內到。"
+  },
+  {
+    "word": "outcome",
+    "type": "noun",
+    "meaning": "the result of something",
+    "meaning_zh": "結果",
+    "example": "We’ll see the outcome tomorrow.",
+    "example_zh": "明天就會看到結果。"
+  },
+  {
+    "word": "biased",
+    "type": "adjective",
+    "meaning": "showing preference for one side unfairly",
+    "meaning_extended": "can be used casually to say someone is not being objective",
+    "meaning_zh": "有偏見的／偏心的（也可日常用）",
+    "example": "You’re being biased.",
+    "example_zh": "你這樣有點偏心。"
+  },
+  {
+    "word": "takeaway",
+    "type": "noun",
+    "meaning": "the main point or lesson learned from something",
+    "meaning_zh": "重點／收穫",
+    "example": "What’s your main takeaway?",
+    "example_zh": "你的重點收穫是什麼？"
+  },
+  {
+    "word": "straightforward",
+    "type": "adjective",
+    "meaning": "simple, clear, and easy to understand",
+    "meaning_zh": "很直接的／很簡單明瞭的",
+    "example": "The instructions were straightforward.",
+    "example_zh": "說明很簡單明瞭。"
+  },
+  {
+    "word": "rough",
+    "type": "adjective",
+    "meaning": "difficult, unpleasant, or challenging",
+    "meaning_zh": "很難受的／很辛苦的",
+    "example": "That meeting was rough.",
+    "example_zh": "那個會議真的很難受。"
+  },
+  {
+    "word": "decent",
+    "type": "adjective",
+    "meaning": "pretty good; acceptable but not amazing",
+    "meaning_zh": "還不錯／可以",
+    "example": "The food was decent.",
+    "example_zh": "那食物還不錯。"
+  },
+  {
+    "word": "fair",
+    "type": "slang",
+    "meaning": "reasonable or acceptable",
+    "meaning_zh": "有道理／可以接受",
+    "example": "That’s fair.",
+    "example_zh": "那很合理。"
+  },
+{
+    "word": "bare minimum",
+    "type": "phrase",
+    "meaning": "the least amount of effort or work required",
+    "meaning_zh": "最低限度／最基本的",
+    "example": "He did the bare minimum.",
+    "example_zh": "他只做了最基本的。"
+  },
+  {
+    "word": "overrated",
+    "type": "adjective",
+    "meaning": "considered better than it actually is",
+    "meaning_zh": "被高估的",
+    "example": "That place is overrated.",
+    "example_zh": "那地方被高估了。"
+  },
+  {
+    "word": "underrated",
+    "type": "adjective",
+    "meaning": "better than people think; not appreciated enough",
+    "meaning_zh": "被低估的",
+    "example": "That movie is underrated.",
+    "example_zh": "那部電影被低估了。"
+  },
+  {
+    "word": "catchy",
+    "type": "adjective",
+    "meaning": "easy to remember, especially for songs or phrases",
+    "meaning_zh": "朗朗上口的／很洗腦的",
+    "example": "That song is really catchy.",
+    "example_zh": "那首歌很洗腦。"
+  },
+  {
+    "word": "cut off",
+    "type": "phrasal verb",
+    "meaning": "to interrupt someone or stop something suddenly",
+    "meaning_zh": "打斷／中斷",
+    "example": "He cut me off while I was talking.",
+    "example_zh": "我在講話的時候他打斷我。"
+  },
+{
+    "word": "flex / subtle flex",
+    "type": "slang",
+    "meaning": "to show off something; “subtle flex” means showing off in a low-key or indirect way",
+    "meaning_zh": "炫耀／低調炫耀",
+    "example": "That post was a subtle flex.",
+    "example_zh": "那篇貼文是在低調炫耀。"
+  },
+  {
+    "word": "commitment",
+    "type": "noun",
+    "meaning": "a promise or decision to stay dedicated to something or someone",
+    "meaning_zh": "承諾／投入",
+    "example": "He’s not ready for commitment.",
+    "example_zh": "他還沒準備好投入一段關係。"
+  },
+  {
+    "word": "situationship",
+    "type": "slang",
+    "meaning": "a romantic or close relationship that is not clearly defined or committed",
+    "meaning_zh": "曖昧關係／不明確的關係",
+    "example": "They’re in a situationship.",
+    "example_zh": "他們現在是曖昧關係。"
+  },
+  {
+    "word": "talking stage",
+    "type": "phrase",
+    "meaning": "the early stage of getting to know someone romantically before a relationship is defined",
+    "meaning_zh": "曖昧初期／剛開始聊天認識的階段",
+    "example": "We’re still in the talking stage.",
+    "example_zh": "我們還在曖昧初期。"
+  },
+  {
+    "word": "hookup",
+    "type": "slang",
+    "meaning": "a casual romantic or physical interaction without commitment",
+    "meaning_zh": "隨意約會／短暫親密關係",
+    "example": "It was just a hookup, nothing serious.",
+    "example_zh": "那只是短暫的關係，沒有很認真。"
+  },
+  {
+    "word": "pressed",
+    "type": "slang",
+    "meaning": "upset, bothered, or overly affected by something",
+    "meaning_zh": "很在意／有點氣",
+    "example": "Why are you so pressed about it?",
+    "example_zh": "你幹嘛那麼在意？"
+  },
+  {
+    "word": "built",
+    "type": "slang",
+    "meaning": "having a muscular or well-developed body",
+    "meaning_zh": "很壯的／身材很好",
+    "example": "He’s really built.",
+    "example_zh": "他身材真的很好。"
+  },
+  {
+    "word": "out of pocket",
+    "type": "slang",
+    "meaning": "acting in a way that is inappropriate, unexpected, or out of line",
+    "meaning_zh": "太誇張／不太對勁",
+    "example": "That comment was out of pocket.",
+    "example_zh": "那個發言有點太誇張了。"
+  },
+  {
+    "word": "link",
+    "type": "slang",
+    "meaning": "to meet up with someone",
+    "meaning_zh": "見面／約出來",
+    "example": "Let’s link later.",
+    "example_zh": "我們晚點見面。"
+  },
+  {
+    "word": "blackout",
+    "type": "noun/verb",
+    "meaning": "to lose memory due to drinking too much alcohol",
+    "meaning_zh": "喝到斷片",
+    "example": "I blacked out last night.",
+    "example_zh": "我昨天喝到斷片。"
+  },
+{
+    "word": "grind",
+    "type": "slang",
+    "meaning": "to work hard consistently toward a goal",
+    "meaning_slang": "often used for studying, working, or self-improvement (not literal grinding)",
+    "meaning_zh": "努力拼／一直努力做",
+    "example": "I’ve been grinding all week.",
+    "example_zh": "我整個禮拜都在拼。"
+  },
+  {
+    "word": "hit (gym context)",
+    "type": "slang",
+    "meaning": "to go train or work on a specific muscle group",
+    "meaning_zh": "練（某部位）",
+    "example": "I’m gonna hit legs today.",
+    "example_zh": "我今天要練腿。"
+  },
+  {
+    "word": "low stakes / high stakes",
+    "type": "phrase",
+    "meaning": "“low stakes” means the outcome is not very important; “high stakes” means the outcome is very important or has big consequences",
+    "meaning_zh": "低風險／高風險（影響大或小）",
+    "example": "It’s low stakes, so don’t stress.",
+    "example_zh": "這沒什麼影響，不用壓力那麼大。",
+    "example_2": "This is a high stakes situation.",
+    "example_zh_2": "這是個影響很大的情況。"
+  },
+  {
+    "word": "overthink",
+    "type": "verb",
+    "meaning": "to think about something too much, often causing stress or confusion",
+    "meaning_zh": "想太多",
+    "example": "You’re overthinking it.",
+    "example_zh": "你想太多了。"
+  },
+  {
+    "word": "in the moment",
+    "type": "phrase",
+    "meaning": "focused on the present situation without thinking too much about the future or past",
+    "meaning_zh": "當下／活在當下",
+    "example": "I was just living in the moment.",
+    "example_zh": "我當時只是活在當下。"
+  },
+  {
+    "word": "hard pass",
+    "type": "slang",
+    "meaning": "a strong or definite no",
+    "meaning_zh": "完全不要／直接拒絕",
+    "example": "Yeah, that’s a hard pass.",
+    "example_zh": "那我完全不要。"
+  },
+  {
+    "word": "no-brainer",
+    "type": "noun",
+    "meaning": "something that is very easy to decide or obvious",
+    "meaning_zh": "不用想的事／很明顯的選擇",
+    "example": "It’s a no-brainer.",
+    "example_zh": "這根本不用想。"
+  },
+  {
+    "word": "salty",
+    "type": "slang",
+    "meaning": "upset, annoyed, or bitter (often over something small)",
+    "meaning_zh": "有點不爽／在不爽",
+    "example": "He’s still salty about losing.",
+    "example_zh": "他還在不爽輸掉這件事。"
+  },
+  {
+    "word": "glitch",
+    "type": "noun/verb",
+    "meaning": "a small problem or error, especially in a system or behavior",
+    "meaning_zh": "小故障／卡住",
+    "example": "My phone just glitched.",
+    "example_zh": "我手機剛剛卡住了。"
+  },
+  {
+    "word": "bold",
+    "type": "adjective",
+    "meaning": "confident and not afraid to take risks or say things directly",
+    "meaning_zh": "很敢的／很直接的",
+    "example": "That was a bold move.",
+    "example_zh": "那真的很敢。"
+  },
+  {
+    "word": "player",
+    "type": "slang",
+    "meaning": "someone who dates or flirts with many people without commitment",
+    "meaning_zh": "玩咖／很會撩的人",
+    "example": "He’s kind of a player.",
+    "example_zh": "他有點像玩咖。"
+  },
+  {
+    "word": "intense",
+    "type": "adjective",
+    "meaning": "very strong or extreme in feeling or situation",
+    "meaning_zh": "很強烈的／有點誇張的",
+    "example": "That workout was intense.",
+    "example_zh": "那個訓練真的很累。"
+  }
+]
